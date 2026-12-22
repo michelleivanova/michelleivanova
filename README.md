@@ -6,6 +6,7 @@
 <img src="./images/chart.svg" height="20" style="vertical-align: middle;" /> &nbsp; marketer and builder blending strategy, data, design, and automation<br />
 <img src="./images/robot.svg" height="20" style="vertical-align: middle;" /> &nbsp; creating systems that simplify workflows and make teams move faster<br />
 <img src="./images/headphones.svg" height="20" style="vertical-align: middle;" /> &nbsp; building AI and data tools across marketing, operations, creator growth, and decision systems<br />
+<img src="./images/pin.svg" height="20" style="vertical-align: middle;" /> &nbsp; right now: growth marketing partner for a kids money app, and running imivs consulting<br />
 
 ## <img src="./images/folder.svg" height="24" style="vertical-align: middle;" /> &nbsp; featured projects
 
@@ -36,8 +37,17 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-BBD6F2?style=flat-square&logo=githubactions&logoColor=232323)
 ![Docker](https://img.shields.io/badge/Docker-C7E2D5?style=flat-square&logo=docker&logoColor=232323)
 
+![Make](https://img.shields.io/badge/Make-232323?style=flat-square&logo=make&logoColor=white)
+![HubSpot](https://img.shields.io/badge/HubSpot-F8C9B4?style=flat-square&logo=hubspot&logoColor=232323)
+![Salesforce](https://img.shields.io/badge/Salesforce-8BB8D8?style=flat-square&logo=salesforce&logoColor=232323)
+![Tableau](https://img.shields.io/badge/Tableau-C7E2D5?style=flat-square&logo=tableau&logoColor=232323)
+![Power BI](https://img.shields.io/badge/Power_BI-F5D36C?style=flat-square&logoColor=232323)
+![Google Analytics](https://img.shields.io/badge/Google_Analytics-BBD6F2?style=flat-square&logo=googleanalytics&logoColor=232323)
+![Looker Studio](https://img.shields.io/badge/Looker_Studio-232323?style=flat-square&logo=looker&logoColor=white)
+
 ## <img src="./images/link.svg" height="24" style="vertical-align: middle;" /> &nbsp; connect
 
 
 <img src="./images/linkedin.svg" height="20" style="vertical-align: middle;" /> &nbsp; linkedin: [`michelle-ivanova`](https://www.linkedin.com/in/michelle-ivanova) <br />
-<img src="./images/site.svg" height="20" style="vertical-align: middle;" /> &nbsp; portfolio: [`michelleivanova.lovable.app`](https://michelleivanova.lovable.app)
+<img src="./images/site.svg" height="20" style="vertical-align: middle;" /> &nbsp; portfolio: [`michelleivanova.lovable.app`](https://michelleivanova.lovable.app) <br />
+<img src="./images/site.svg" height="20" style="vertical-align: middle;" /> &nbsp; imivs consulting: [`imivsconsulting.com`](https://imivsconsulting.com)
